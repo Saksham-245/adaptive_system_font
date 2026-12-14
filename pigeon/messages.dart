@@ -6,8 +6,10 @@ import 'package:pigeon/pigeon.dart';
   PigeonOptions(
     dartPackageName: 'adaptive_system_font',
     dartOut: 'lib/src/messages.g.dart',
-    kotlinOut: 'android/src/main/kotlin/com/example/adaptive_system_font/Messages.g.kt',
-    kotlinOptions: KotlinOptions(package: 'com.example.adaptive_system_font'),
+    kotlinOut: 'android/src/main/kotlin/io/github/saksham245/adaptive_system_font/Messages.g.kt',
+    kotlinOptions: KotlinOptions(
+      package: 'io.github.saksham245.adaptive_system_font',
+    ),
     swiftOut: 'ios/adaptive_system_font/Sources/adaptive_system_font/Messages.g.swift',
   ),
 )

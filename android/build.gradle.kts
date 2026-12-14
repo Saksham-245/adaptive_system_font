@@ -1,4 +1,4 @@
-group = "com.example.adaptive_system_font"
+group = "io.github.saksham245.adaptive_system_font"
 version = "1.0-SNAPSHOT"
 
 buildscript {
@@ -26,7 +26,7 @@ plugins {
 }
 
 android {
-    namespace = "com.example.adaptive_system_font"
+    namespace = "io.github.saksham245.adaptive_system_font"
 
     compileSdk = 36
 

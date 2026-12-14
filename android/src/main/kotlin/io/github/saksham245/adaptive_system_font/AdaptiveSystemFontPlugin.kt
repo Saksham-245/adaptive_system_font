@@ -1,4 +1,4 @@
-package com.example.adaptive_system_font
+package io.github.saksham245.adaptive_system_font
 
 import android.content.Context
 import android.os.Build

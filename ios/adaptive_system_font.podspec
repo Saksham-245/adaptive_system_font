@@ -9,9 +9,9 @@ Pod::Spec.new do |s|
   s.description      = <<-DESC
 Makes Flutter text follow the system font.
                        DESC
-  s.homepage         = 'http://example.com'
+  s.homepage         = 'https://github.com/Saksham-245/adaptive_system_font'
   s.license          = { :file => '../LICENSE' }
-  s.author           = { 'adaptive_system_font authors' => 'noreply@example.com' }
+  s.author           = 'Saksham Mathur'
   s.source           = { :path => '.' }
   s.source_files = 'adaptive_system_font/Sources/adaptive_system_font/**/*'
   s.dependency 'Flutter'

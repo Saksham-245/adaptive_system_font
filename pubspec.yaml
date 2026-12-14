@@ -1,7 +1,8 @@
 name: adaptive_system_font
 description: "Makes Flutter text follow the Android system font, including user-selected OEM fonts."
 version: 0.0.1
-homepage:
+repository: https://github.com/Saksham-245/adaptive_system_font
+issue_tracker: https://github.com/Saksham-245/adaptive_system_font/issues
 
 environment:
   sdk: ^3.14.2
@@ -36,7 +37,7 @@ flutter:
   plugin:
     platforms:
       android:
-        package: com.example.adaptive_system_font
+        package: io.github.saksham245.adaptive_system_font
         pluginClass: AdaptiveSystemFontPlugin
       ios:
         pluginClass: AdaptiveSystemFontPlugin
