@@ -27,6 +27,11 @@ The builder rebuilds when the user picks another font: the plugin checks each
 time the app is resumed, so no restart is needed. Without the builder, listen to
 `AdaptiveSystemFont.listenable`.
 
+On a Galaxy S24, changing the font style makes Android recreate the activity.
+The new font loads automatically, but Flutter starts afresh, so keep any state
+you need with [state restoration](https://api.flutter.dev/flutter/widgets/RestorationMixin-mixin.html)
+or storage.
+
 ## Behaviour
 
 | Device | Result (`SystemFont.status`) |

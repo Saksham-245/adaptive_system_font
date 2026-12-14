@@ -11,8 +11,9 @@ The test app lives in `example/`.
 
 ## Current phase
 Version 1 built. Verified on a Galaxy S24 (Android 17, One UI 9): `TextRunShaper`
-reports the user-selected Samsung font and Flutter renders it. Android 7 to 10 and
-live font switching are **not yet verified**.
+reports the user-selected Samsung font and Flutter renders it. Switching fonts
+works there, through Android recreating the activity. Android 7 to 10 and the
+in-place swap on resume are **not yet verified on a device**.
 
 ## Key constraints
 - Android 7+ (API 24). Android 12+ asks the system which font file it uses; older
